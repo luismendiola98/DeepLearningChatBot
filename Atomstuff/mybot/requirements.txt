@@ -2,7 +2,7 @@
 # Usage: pip install -r requirements.txt
 
 Flask>=1.0.0,<1.1
-chatterbot==0.8.7
+chatterbot==1.2.14
 SQLAlchemy>=1.3.0,<1.4
 Pillow>=5.0
 pytz>=2018
